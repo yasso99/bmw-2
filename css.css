@@ -1,0 +1,226 @@
+body {
+    /* ربط الصورة كخلفية للموقع كله */
+    background-image: url('img/mbc.jpeg');
+    
+    /* جعل الخلفية ثابتة لا تتحرك مع السكرول */
+    background-attachment: fixed;
+    
+    /* جعل الصورة تغطي كامل مساحة الشاشة */
+    background-size: cover;
+    
+    /* وضع الصورة في المنتصف */
+    background-position: center;
+    
+    /* منع تكرار الصورة */
+    background-repeat: no-repeat;
+    
+    margin: 0;
+    padding: 0;
+}
+
+
+.car-1 {
+    width: 350px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    left: 15px;
+    top: 15px;
+}
+.car-1-p {
+    margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 12px;
+    margin: 5px;
+    margin-top: 20px;
+    color: white;
+}
+
+
+.car-2 { 
+     width: 350px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: -384px;
+    right: -465px;
+
+}
+
+.car-2-p {
+        margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 465px;
+    margin: 5px;
+    top: -400px;
+    color: white;
+}
+
+.car-3 {
+        width: 420px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: -761px;
+    right: -900px;
+}
+
+.car-3-p {
+        margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 910px;
+    margin: 5px;
+    top: -781px;
+    color: white;
+}
+
+
+.car-4 {
+      width: 350px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    left: 15px;
+    top: -670px;
+}
+
+.car-4-p {
+      margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 12px;
+    margin: 5px;
+    margin-top: -684px;
+   color: white;
+}
+
+.car-5 {
+      width: 350px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: -689px;
+    right: -465px;
+}
+
+.car-5-p {
+       margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 465px;
+    margin: 5px;
+    top: -709px;
+    color: white;
+    }
+
+.car-6 {
+       width: 420px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: -1072px;
+    right: -900px;
+}
+
+.car-6-p {
+       margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 912px;
+    margin: 5px;
+    top: -1093px;
+    color: white;
+}
+
+
+.car-7 {
+        width: 350px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    left: 15px;
+    top: -1010px;
+}
+
+.car-7-p {
+    margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 12px;
+    margin: 5px;
+    margin-top: -1030px;
+    color: white;
+}
+
+.car-8 {
+     width: 350px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: -1010px;
+    right: -465px;
+}
+
+.car-8-p {
+       margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 465px;
+    margin: 5px;
+    top: -1030px;
+    color: white;
+}
+
+
+.car-1-x {
+           width: 403px;
+    border-radius: 15px 15px 15px 15px;
+    position: relative;
+    top: -1365px;
+    right: -900px;
+}
+
+.car-1-p-x {
+      margin-top: 20px;
+    line-height: 1.0;
+    font-weight: bold;
+    font-size: 23px;
+    max-width: 370px;
+    position: relative;
+    left: 912px;
+    margin: 5px;
+    top: -1380px;
+    color: white;
+}
+.p-p {
+
+}
+
+
+
+
+
+
+
+
+
+
